@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Easy Chemistry by S.P. Sir — Chemistry Coaching Bardhaman</title>
+  <meta name="description" content="Easy Chemistry by S.P. Sir — Bardhaman's most trusted chemistry coaching for NEET, JEE, WBCHSE, CBSE & board exams. Open daily 9AM–9PM at Chhotonilpur Road, Perbirhata, Bardhaman."/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,400&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div id="cur"></div>
+  <div id="cur-r"></div>
+
+  <nav id="navbar">
+    <a href="#hero" class="logo">Easy <span>Chemistry</span></a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#courses">Courses</a></li>
+      <li><a href="#journey">Journey</a></li>
+      <li><a href="#stories">Stories</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#contact" class="nav-cta">Enroll Now</a></li>
+    </ul>
+    <button class="hamburger" id="ham" aria-label="Open Menu"><span></span><span></span><span></span></button>
+  </nav>
+
+  <div class="mob-drawer" id="drawer">
+    <button class="mob-close" id="dClose">✕</button>
+    <a href="#about" class="dl">About</a>
+    <a href="#courses" class="dl">Courses</a>
+    <a href="#journey" class="dl">Journey</a>
+    <a href="#stories" class="dl">Stories</a>
+    <a href="#testimonials" class="dl">Reviews</a>
+    <a href="#contact" class="dl">Contact</a>
+  </div>
+
+  <!-- HERO -->
+  <section id="hero">
+    <canvas id="pcanvas"></canvas>
+    <svg class="hero-geo" viewBox="0 0 500 500" fill="none">
+      <circle cx="250" cy="250" r="225" stroke="rgba(129,140,248,0.1)" stroke-width="1"/>
+      <circle cx="250" cy="250" r="175" stroke="rgba(34,211,238,0.07)" stroke-width="1" stroke-dasharray="8 6"/>
+      <circle cx="250" cy="250" r="115" stroke="rgba(129,140,248,0.09)" stroke-width="1"/>
+      <circle cx="250" cy="250" r="60" stroke="rgba(244,114,43,0.12)" stroke-width="1" stroke-dasharray="4 4"/>
+    </svg>
+    <div class="hwm">CHEMISTRY</div>
+    <div class="orb orb-v"  style="width:500px;height:500px;top:-100px;left:-80px;animation-duration:16s"></div>
+    <div class="orb orb-cy" style="width:380px;height:380px;bottom:0;right:5%;animation-duration:12s;animation-direction:alternate-reverse"></div>
+    <div class="hero-inner">
+      <div class="eyebrow">Bardhaman's Most Trusted Chemistry Coaching Institute</div>
+      <h1 class="hero-h1">
+        Master the Art of<br>
+        <span class="ora" id="typed-text"></span><br>
+        <span class="out">Competitive</span> Chemistry
+      </h1>
+      <p class="hero-p">From NEET to JEE, Class XI–XII to Board Exams — S.P. Sir has crafted a proven system that transforms Chemistry from your biggest fear into your greatest strength.</p>
+      <div class="hero-tagline" lang="bn">রসায়ন সহজ হলে সাফল্য নিশ্চিত</div>
+      <div class="hero-btns">
+        <a href="#courses" class="btn-or"><span>Explore Courses</span><span>→</span></a>
+        <a href="#stories" class="btn-gh">See Success Stories</a>
+      </div>
+      <div class="hero-stats">
+        <div class="si"><span class="sn" data-target="5000">0</span><div class="sl">Students Trained</div></div>
+        <div class="si"><span class="sn" data-target="2000">0</span><div class="sl">NEET / JEE Qualifiers</div></div>
+        <div class="si"><span class="sn" data-target="95">0</span><div class="sl">% Board Success Rate</div></div>
+        <div class="si"><span class="sn" data-target="10">0</span><div class="sl">Years of Excellence</div></div>
+      </div>
+    </div>
+    <div class="scroll-cue">Scroll</div>
+  </section>
+
+  <div class="mwrap" aria-hidden="true"><div class="mtrack" id="mq"></div></div>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="orb orb-v"  style="width:400px;height:400px;top:0;right:-100px;animation-duration:18s"></div>
+    <div class="orb orb-og" style="width:300px;height:300px;bottom:0;left:-80px;animation-duration:14s"></div>
+    <!-- Skewed colour-bleed divider line between columns -->
+    <div class="about-divider"></div>
+    <div class="ag">
+      <div class="af rv">
+        <div class="acorn"></div>
+        <div class="acorn-br"></div>
+        <div class="ab">
+          <div class="ap"><div class="ic">🧪</div><p>Photo of S.P. Sir</p></div>
+        </div>
+        <div class="abadge"><div class="abadge-i"><div class="n">10+</div><div class="l">Years<br>Expert</div></div></div>
+      </div>
+      <div class="atext rv">
+        <span class="stag">About S.P. Sir</span>
+        <h2 class="sh">S.P. Sir —<br><em>The Chemistry Simplifier</em></h2>
+        <p>S.P. Sir is Bardhaman's most celebrated chemistry educator, renowned for his extraordinary ability to make even the most complex chemical concepts feel simple and intuitive. With over a decade of dedicated teaching, he has guided thousands of students from West Bengal and beyond to excel in board exams and competitive entrances alike.</p>
+        <p>His teaching philosophy is built on one powerful idea: Chemistry should never be feared — it should be understood. By breaking down Physical, Organic, and Inorganic Chemistry into clear, logical building blocks, S.P. Sir's students consistently achieve top scores in NEET, JEE, and WBCHSE board examinations.</p>
+        <p>The vibrant atmosphere at Easy Chemistry — from energetic classroom sessions to celebratory student events — reflects a community where learning meets inspiration. Every student who walks in leaves with clarity, confidence, and a genuine love for Chemistry.</p>
+        <div class="pills">
+          <span class="pill">NEET Expert</span><span class="pill">JEE Chemistry</span><span class="pill">WBCHSE</span>
+          <span class="pill">CBSE / ISC</span><span class="pill">Physical Chemistry</span><span class="pill">Organic Chemistry</span><span class="pill">Inorganic Chemistry</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COURSES -->
+  <section id="courses">
+    <div class="orb orb-cy" style="width:350px;height:350px;top:10%;left:-80px;animation-duration:15s"></div>
+    <div class="orb orb-v"  style="width:400px;height:400px;bottom:5%;right:-80px;animation-duration:19s"></div>
+    <div class="chd rv">
+      <span class="stag">What We Offer</span>
+      <h2 class="sh">Courses Built for<br><span style="background:linear-gradient(135deg,var(--v),var(--cy));-webkit-background-clip:text;-webkit-text-fill-color:transparent">Every Student</span></h2>
+      <p class="ssub">Structured programs aligned with actual exam patterns. Whether you're a board student or a NEET/JEE aspirant, there's a course designed exactly for you.</p>
+    </div>
+    <div class="course-slider-wrap rv">
+      <button class="sl-btn sl-prev" id="coursePrev" aria-label="Previous Course">&#8249;</button>
+      <div class="slider-viewport">
+        <div class="slider-track" id="courseTrack">
+
+          <div class="cc">
+            <div class="cc-inner">
+              <div class="cc-i">📚</div>
+              <div class="ctg">Foundation</div>
+              <div class="ct">Class VIII–X Chemistry</div>
+              <p class="cd">Build rock-solid fundamentals in Chemistry for WBBSE, CBSE, and ICSE students — concepts taught with clarity, real-world examples, and exam-focused practice sets.</p>
+            </div>
+            <div class="cc-foot">
+              <a href="#contact" class="cl">Enroll Now <span>→</span></a>
+              <div class="cc-arr">→</div>
+            </div>
+          </div>
+
+          <div class="cc">
+            <div class="cc-inner">
+              <div class="cc-i">🎓</div>
+              <div class="ctg">Senior Secondary</div>
+              <div class="ct">Class XI–XII Board Prep</div>
+              <p class="cd">Master the complete WBCHSE, CBSE, and ISC Chemistry syllabus — Physical, Organic, and Inorganic Chemistry with structured notes, mock tests, and doubt-clearing sessions.</p>
+            </div>
+            <div class="cc-foot">
+              <a href="#contact" class="cl">Enroll Now <span>→</span></a>
+              <div class="cc-arr">→</div>
+            </div>
+          </div>
+
+          <div class="cc">
+            <div class="cc-inner">
+              <div class="cc-i">🏥</div>
+              <div class="ctg">Medical Entrance</div>
+              <div class="ct">NEET Chemistry Preparation</div>
+              <p class="cd">Comprehensive NEET Chemistry coaching — from thermodynamics and equilibrium to reaction mechanisms and coordination compounds, with high-yield topic focus and full-length mock tests.</p>
+            </div>
+            <div class="cc-foot">
+              <a href="#contact" class="cl">Enroll Now <span>→</span></a>
+              <div class="cc-arr">→</div>
+            </div>
+          </div>
+
+          <div class="cc">
+            <div class="cc-inner">
+              <div class="cc-i">⚗️</div>
+              <div class="ctg">Engineering Entrance</div>
+              <div class="ct">JEE Main &amp; Advanced Chemistry</div>
+              <p class="cd">Targeted JEE Chemistry preparation — deep dives into Physical Chemistry numericals, Organic reaction mechanisms, and Inorganic concepts with previous year question analysis.</p>
+            </div>
+            <div class="cc-foot">
+              <a href="#contact" class="cl">Enroll Now <span>→</span></a>
+              <div class="cc-arr">→</div>
+            </div>
+          </div>
+
+          <div class="cc">
+            <div class="cc-inner">
+              <div class="cc-i">📝</div>
+              <div class="ctg">Mock Tests</div>
+              <div class="ct">Board-Specific Test Series</div>
+              <p class="cd">Rigorous chapter-wise and full-length mock tests modelled on actual board and entrance exam patterns, with detailed performance analysis and personalised feedback sessions.</p>
+            </div>
+            <div class="cc-foot">
+              <a href="#contact" class="cl">Enroll Now <span>→</span></a>
+              <div class="cc-arr">→</div>
+            </div>
+          </div>
+
+          <div class="cc">
+            <div class="cc-inner">
+              <div class="cc-i">🎯</div>
+              <div class="ctg">Doubt Clearing</div>
+              <div class="ct">Crash Course &amp; Revision</div>
+              <p class="cd">Intensive revision modules and dedicated doubt-clearing sessions before board and entrance exams — concise notes, rapid-fire MCQ practice, and last-mile concept reinforcement.</p>
+            </div>
+            <div class="cc-foot">
+              <a href="#contact" class="cl">Enroll Now <span>→</span></a>
+              <div class="cc-arr">→</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+      <button class="sl-btn sl-next" id="courseNext" aria-label="Next Course">&#8250;</button>
+    </div>
+    <div class="slider-dots" id="courseDots"></div>
+  </section>
+
+  <!-- JOURNEY — Road Infographic -->
+  <section id="journey">
+    <div class="orb orb-v"  style="width:450px;height:450px;top:-50px;left:-100px;animation-duration:17s"></div>
+    <div class="orb orb-cy" style="width:350px;height:350px;bottom:-50px;right:-80px;animation-duration:13s"></div>
+    <div class="jhd rv">
+      <span class="stag">The Journey</span>
+      <h2 class="sh">From Passion to<br><span style="background:linear-gradient(135deg,var(--og),var(--ogl));-webkit-background-clip:text;-webkit-text-fill-color:transparent">Legacy</span></h2>
+      <p class="ssub">Every great educator has a defining story. Here is the road S.P. Sir walked — one milestone at a time — to become the name thousands in Bardhaman trust for Chemistry.</p>
+    </div>
+
+    <div class="jtrack">
+      <div class="jroad">
+        <div class="jroad-surface">
+          <div class="jroad-cap"></div>
+          <div class="jroad-cap bottom"></div>
+        </div>
+      </div>
+
+      <div class="j-start-marker"><div class="j-flag start">🚀 The Journey Begins</div></div>
+
+      <div class="jrow">
+        <div class="jcol-left">
+          <div class="jcard rv">
+            <div class="jyr">Milestone 01 · 2014</div>
+            <h3 class="jtit">The Spark — A Chemist Finds His Calling</h3>
+            <p class="jdesc">S.P. Sir's passion for Chemistry and a deep belief that the subject is misunderstood by most students led to his first teaching sessions in Bardhaman. Early students were amazed by how he could make complex reactions feel logical and simple.</p>
+            <div class="jpills"><span class="jpill">Early Teaching</span><span class="jpill">Concept First</span><span class="jpill">Bardhaman Roots</span></div>
+          </div>
+        </div>
+        <div class="jcol-c"><div class="jdot">01</div></div>
+        <div class="jcol-empty"></div>
+      </div>
+
+      <div class="jrow">
+        <div class="jcol-empty"></div>
+        <div class="jcol-c"><div class="jdot">02</div></div>
+        <div class="jcol-right">
+          <div class="jcard rv">
+            <div class="jyr">Milestone 02 · 2016</div>
+            <h3 class="jtit">Easy Chemistry — The Institute is Born</h3>
+            <p class="jdesc">Easy Chemistry by S.P. Sir was formally established at Chhotonilpur Road, Perbirhata, Bardhaman. The institute quickly gained a reputation for transforming students who feared Chemistry into confident high-scorers in board exams.</p>
+            <div class="jpills"><span class="jpill">Institute Founded</span><span class="jpill">Board Results</span><span class="jpill">Community Built</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="jrow">
+        <div class="jcol-left">
+          <div class="jcard rv">
+            <div class="jyr">Milestone 03 · 2019</div>
+            <h3 class="jtit">The Rise — NEET &amp; JEE Successes</h3>
+            <p class="jdesc">Easy Chemistry expanded its focus to NEET and JEE aspirants. S.P. Sir's structured, concept-driven approach started producing remarkable results — multiple students qualifying for medical and engineering colleges across India.</p>
+            <div class="jpills"><span class="jpill">NEET Qualifiers</span><span class="jpill">JEE Results</span><span class="jpill">2000+ Students</span></div>
+          </div>
+        </div>
+        <div class="jcol-c"><div class="jdot">03</div></div>
+        <div class="jcol-empty"></div>
+      </div>
+
+      <div class="jrow">
+        <div class="jcol-empty"></div>
+        <div class="jcol-c"><div class="jdot">04</div></div>
+        <div class="jcol-right">
+          <div class="jcard rv">
+            <div class="jyr">Milestone 04 · 2024</div>
+            <h3 class="jtit">A Legacy of 5000+ Students</h3>
+            <p class="jdesc">Today, Easy Chemistry stands as Bardhaman's most trusted chemistry coaching institute — with over 5000 students trained, open seven days a week, and a community that celebrates every student's success as their own.</p>
+            <div class="jpills"><span class="jpill">5000+ Students</span><span class="jpill">Top Rated</span><span class="jpill">Daily 9AM–9PM</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="j-end-marker"><div class="j-flag end">🏆 Legacy Continued</div></div>
+    </div>
+  </section>
+
+  <!-- SUCCESS STORIES -->
+  <section id="stories">
+    <div class="orb orb-og" style="width:380px;height:380px;top:5%;right:-80px;animation-duration:16s"></div>
+    <div class="orb orb-v"  style="width:320px;height:320px;bottom:10%;left:-60px;animation-duration:11s"></div>
+    <div class="strhd rv">
+      <span class="stag">Success Stories</span>
+      <h2 class="sh">Where Dreams<br><span style="background:linear-gradient(135deg,var(--og),var(--ogl));-webkit-background-clip:text;-webkit-text-fill-color:transparent">Become Results</span></h2>
+      <p class="ssub">Real students. Real selections. Living proof of what the Easy Chemistry method can do.</p>
+    </div>
+    <div class="story-slider-wrap rv">
+      <button class="sl-btn sl-prev" id="storyPrev" aria-label="Previous Story">&#8249;</button>
+      <div class="slider-viewport">
+        <div class="slider-track" id="storyTrack">
+
+          <div class="story-card featured">
+            <div class="sc-body">
+              <span class="s-badge">NEET UG</span>
+              <span class="s-quote-mark">"</span>
+              <p class="s-quote">Chemistry was my weakest subject going into NEET. S.P. Sir broke down every chapter — from thermodynamics to organic mechanisms — with such clarity that I actually started enjoying it. Scored 160/180 in Chemistry in my final attempt!</p>
+              <div class="s-result">MBBS Admitted · R.G. Kar Medical College 2023</div>
+              <div class="s-divider"></div>
+              <div class="s-author"><div class="s-avatar">SB</div><div><div class="s-name">Shreya Banerjee</div><div class="s-info">Bardhaman, WB · 2nd Attempt</div></div></div>
+            </div>
+          </div>
+
+          <div class="story-card">
+            <div class="sc-body">
+              <span class="s-badge">JEE Main</span>
+              <span class="s-quote-mark">"</span>
+              <p class="s-quote">S.P. Sir's approach to Physical Chemistry numericals changed everything for me. His step-by-step method for electrochemistry and chemical kinetics gave me a 99 percentile in Chemistry in JEE Main. Incredible teacher!</p>
+              <div class="s-result">B.Tech Admitted · NIT Durgapur 2023</div>
+              <div class="s-divider"></div>
+              <div class="s-author"><div class="s-avatar">RM</div><div><div class="s-name">Rahul Mandal</div><div class="s-info">Burdwan, WB · 1st Attempt</div></div></div>
+            </div>
+          </div>
+
+          <div class="story-card">
+            <div class="sc-body">
+              <span class="s-badge">WBCHSE</span>
+              <span class="s-quote-mark">"</span>
+              <p class="s-quote">I scored 97/100 in Chemistry in the WBCHSE board exam thanks to S.P. Sir's structured notes and the weekly mock tests. His doubt-clearing sessions before exams are absolutely invaluable. I went from 60% to state-level marks!</p>
+              <div class="s-result">97/100 · WBCHSE Board Topper 2023</div>
+              <div class="s-divider"></div>
+              <div class="s-author"><div class="s-avatar">PD</div><div><div class="s-name">Priya Das</div><div class="s-info">Kalna, WB · Class XII</div></div></div>
+            </div>
+          </div>
+
+          <div class="story-card featured">
+            <div class="sc-body">
+              <span class="s-badge">NEET UG</span>
+              <span class="s-quote-mark">"</span>
+              <p class="s-quote">Three years of attempts. One year with S.P. Sir. The difference was night and day. His organic chemistry reaction maps and inorganic tricks helped me memorise and apply concepts with speed I never thought possible. Got into a government medical college!</p>
+              <div class="s-result">MBBS Admitted · Midnapore Medical College 2022</div>
+              <div class="s-divider"></div>
+              <div class="s-author"><div class="s-avatar">AK</div><div><div class="s-name">Aryan Khan</div><div class="s-info">Asansol, WB · 4th Attempt</div></div></div>
+            </div>
+          </div>
+
+          <div class="story-card">
+            <div class="sc-body">
+              <span class="s-badge">JEE Advanced</span>
+              <span class="s-quote-mark">"</span>
+              <p class="s-quote">S.P. Sir's JEE Advanced Chemistry sessions are exceptional. His problem-solving approach for coordination chemistry and p-block elements gave me the edge I needed. Cleared JEE Advanced in my first attempt from a small town!</p>
+              <div class="s-result">B.Tech Admitted · IIT Kharagpur 2023</div>
+              <div class="s-divider"></div>
+              <div class="s-author"><div class="s-avatar">DS</div><div><div class="s-name">Debopriyo Sarkar</div><div class="s-info">Bardhaman, WB · 1st Attempt</div></div></div>
+            </div>
+          </div>
+
+          <div class="story-card">
+            <div class="sc-body">
+              <span class="s-badge">CBSE Board</span>
+              <span class="s-quote-mark">"</span>
+              <p class="s-quote">Chemistry used to terrify me before I joined Easy Chemistry. S.P. Sir's calm, logical teaching style made every concept click. I got 95/100 in CBSE Class XII Chemistry — something I never imagined possible. Thank you, Sir!</p>
+              <div class="s-result">95/100 · CBSE Class XII 2023</div>
+              <div class="s-divider"></div>
+              <div class="s-author"><div class="s-avatar">MR</div><div><div class="s-name">Meghna Roy</div><div class="s-info">Bardhaman, WB · Class XII</div></div></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+      <button class="sl-btn sl-next" id="storyNext" aria-label="Next Story">&#8250;</button>
+    </div>
+    <div class="slider-dots" id="storyDots"></div>
+  </section>
+
+  <!-- NUMBERS -->
+  <div id="numbers">
+    <div class="orb orb-og" style="width:300px;height:300px;top:50%;left:50%;transform:translate(-50%,-50%);animation-duration:10s"></div>
+    <div class="ng">
+      <div class="nb rv"><span class="bn" data-target="5000">0</span><div class="bl">Students Enrolled</div></div>
+      <div class="nb rv"><span class="bn" data-target="2000">0</span><div class="bl">NEET / JEE Qualifiers</div></div>
+      <div class="nb rv"><span class="bn" data-target="95">0</span><div class="bl">% Board Success Rate</div></div>
+      <div class="nb rv"><span class="bn" data-target="10">0</span><div class="bl">Years of Expertise</div></div>
+    </div>
+  </div>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials">
+    <div class="orb orb-v"  style="width:400px;height:400px;top:0;right:-80px;animation-duration:14s"></div>
+    <div class="orb orb-cy" style="width:300px;height:300px;bottom:0;left:-60px;animation-duration:17s"></div>
+    <div class="thd rv">
+      <span class="stag">Student Reviews</span>
+      <h2 class="sh">What Our Students<br><span style="background:linear-gradient(135deg,var(--v),var(--cy));-webkit-background-clip:text;-webkit-text-fill-color:transparent">Say About S.P. Sir</span></h2>
+      <p class="ssub">A highly-rated community of learners who found their Chemistry confidence here.</p>
+    </div>
+    <div class="review-slider-wrap rv">
+      <button class="sl-btn sl-prev" id="reviewPrev" aria-label="Previous Review">&#8249;</button>
+      <div class="slider-viewport">
+        <div class="slider-track" id="reviewTrack">
+
+          <div class="tc">
+            <div class="tstars">★★★★★</div>
+            <p class="ttxt">The way S.P. Sir explains chemical bonding and molecular orbital theory is incredible — no rote learning, just pure logic. I stopped fearing Chemistry the moment I joined. Cleared NEET in my second attempt!</p>
+            <div class="tc-div"></div>
+            <div class="tprs"><div class="tav">SC</div><div><div class="tnm">Soumya Chatterjee</div><div class="tinfo">NEET Qualified · Bardhaman</div></div></div>
+          </div>
+
+          <div class="tc">
+            <div class="tstars">★★★★★</div>
+            <p class="ttxt">S.P. Sir's organic chemistry sessions are a masterclass. His reaction mechanism diagrams and memory tricks helped me nail every question in JEE Main. From 60 percentile to 98 percentile in three months!</p>
+            <div class="tc-div"></div>
+            <div class="tprs"><div class="tav">AP</div><div><div class="tnm">Ayan Pal</div><div class="tinfo">JEE Main Qualified · Durgapur</div></div></div>
+          </div>
+
+          <div class="tc">
+            <div class="tstars">★★★★★</div>
+            <p class="ttxt">Best coaching in Bardhaman for Chemistry, without any doubt. The atmosphere is vibrant, the notes are detailed, and S.P. Sir always makes time for doubt-clearing. I scored 100/100 in Unit Tests consistently.</p>
+            <div class="tc-div"></div>
+            <div class="tprs"><div class="tav">TR</div><div><div class="tnm">Tanushree Roy</div><div class="tinfo">WBCHSE Topper · Bardhaman</div></div></div>
+          </div>
+
+          <div class="tc">
+            <div class="tstars">★★★★★</div>
+            <p class="ttxt">I joined Easy Chemistry for NEET crash course revision and it was the best decision I made. The mock test analysis sessions by S.P. Sir identified my weak spots and I improved by 40 marks in just 45 days.</p>
+            <div class="tc-div"></div>
+            <div class="tprs"><div class="tav">NM</div><div><div class="tnm">Nilanjana Mondal</div><div class="tinfo">NEET Qualified · Katwa</div></div></div>
+          </div>
+
+          <div class="tc">
+            <div class="tstars">★★★★★</div>
+            <p class="ttxt">The facility is excellent — accessible, well-equipped, and conveniently located at Chhotonilpur Road. More importantly, S.P. Sir's passion for teaching is unmatched. My son scored 95 in CBSE Chemistry this year.</p>
+            <div class="tc-div"></div>
+            <div class="tprs"><div class="tav">KB</div><div><div class="tnm">Koushik Bose</div><div class="tinfo">Parent · Bardhaman</div></div></div>
+          </div>
+
+          <div class="tc">
+            <div class="tstars">★★★★★</div>
+            <p class="ttxt">Thermodynamics and electrochemistry used to be my nemesis. S.P. Sir's step-by-step numerical approach turned them into my strongest topics. Scored full marks in Physical Chemistry section in JEE Main!</p>
+            <div class="tc-div"></div>
+            <div class="tprs"><div class="tav">RG</div><div><div class="tnm">Rohan Ghosh</div><div class="tinfo">JEE Advanced Qualified · Bardhaman</div></div></div>
+          </div>
+
+        </div>
+      </div>
+      <button class="sl-btn sl-next" id="reviewNext" aria-label="Next Review">&#8250;</button>
+    </div>
+    <div class="slider-dots" id="reviewDots"></div>
+  </section>
+
+  <!-- CTA -->
+  <section id="cta">
+    <div class="cta-stripe"></div>
+    <h2 class="cta-h">Your NEET &amp; JEE Journey<br>Starts with <span>Chemistry.</span></h2>
+    <p class="cta-p">Don't let Chemistry be the reason you miss your dream. Join thousands of successful students who chose S.P. Sir and made it count.</p>
+    <a href="#contact" class="btn-wh">Start Your Journey →</a>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="orb orb-v"  style="width:400px;height:400px;top:0;right:-80px;animation-duration:16s"></div>
+    <div class="orb orb-og" style="width:280px;height:280px;bottom:0;left:-60px;animation-duration:12s"></div>
+    <div class="cong">
+      <div class="rv">
+        <span class="stag">Get In Touch</span>
+        <h2 class="sh">Ready to Master<br><span style="background:linear-gradient(135deg,var(--og),var(--ogl));-webkit-background-clip:text;-webkit-text-fill-color:transparent">Chemistry?</span></h2>
+        <p class="ci-p">Whether you want to enroll, have a question about courses, or want to visit the institute — we're here every day. Reach out and take the first step towards chemistry mastery.</p>
+        <div class="cdet"><div class="cicon">📍</div><div><div class="clbl">Location</div><div class="cval">Chhotonilpur Road, Near Sankharipukur Vivekananda Sebak Sangha, Perbirhata, Bardhaman, West Bengal – 713103</div></div></div>
+        <div class="cdet"><div class="cicon">📞</div><div><div class="clbl">Phone / WhatsApp</div><div class="cval">+91 [Contact Number]</div></div></div>
+        <div class="cdet"><div class="cicon">✉️</div><div><div class="clbl">Email</div><div class="cval"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="472226343e242f222a2e3433353e07202a262e2b6924282a">[email&#160;protected]</a></div></div></div>
+        <div class="cdet"><div class="cicon">🕐</div><div><div class="clbl">Open Hours</div><div class="cval">Daily — 9:00 AM to 9:00 PM (Monday to Sunday)</div></div></div>
+        <div class="cdet"><div class="cicon">♿</div><div><div class="clbl">Accessibility</div><div class="cval">Wheelchair-accessible entrance &amp; seating · Free parking available</div></div></div>
+        <div class="cdet"><div class="cicon">🗺️</div><div><div class="clbl">Get Directions</div><div class="cval"><a href="https://maps.app.goo.gl/bS3orY7N7rYyeFjb6" target="_blank" rel="noopener noreferrer" style="color:var(--v);text-decoration:none;transition:color .3s;" onmouseover="this.style.color='var(--cy)'" onmouseout="this.style.color='var(--v)'">View on Google Maps →</a></div></div></div>
+      </div>
+      <div class="rv">
+        <form class="cform" onsubmit="fSub(event)">
+          <div class="frow">
+            <div class="fg"><label for="fname">Your Name</label><input id="fname" type="text" placeholder="Rahul Sharma" required/></div>
+            <div class="fg"><label for="fphone">Phone Number</label><input id="fphone" type="tel" placeholder="+91 9876543210" required/></div>
+          </div>
+          <div class="fg"><label for="femail">Email Address</label><input id="femail" type="email" placeholder="youremail@gmail.com"/></div>
+          <div class="fg"><label for="fexam">Target Exam / Class</label>
+            <select id="fexam">
+              <option value="">Select your target exam or class</option>
+              <option>NEET (Medical Entrance)</option>
+              <option>JEE Main</option>
+              <option>JEE Advanced</option>
+              <option>Class XI–XII (WBCHSE)</option>
+              <option>Class XI–XII (CBSE)</option>
+              <option>Class XI–XII (ISC)</option>
+              <option>Class IX–X (WBBSE / CBSE)</option>
+              <option>Other / Not Sure</option>
+            </select>
+          </div>
+          <div class="fg"><label for="fmsg">Message</label><textarea id="fmsg" placeholder="Tell us about your current class, preparation level, or any questions about Easy Chemistry..."></textarea></div>
+          <button type="submit" class="fsub">Send Enquiry →</button>
+        </form>
+      </div>
+    </div>
+    <div class="cmap-wrap rv">
+      <div class="cmap-label"><span>📍</span> <span>Find Us — Chhotonilpur Road, Perbirhata, Bardhaman, West Bengal – 713103</span></div>
+      <div class="cmap-frame">
+        <iframe
+          src="https://maps.google.com/maps?q=Easy+Chemistry+by+SP+Sir,+Chhotonilpur+Road,+Perbirhata,+Bardhaman,+West+Bengal+713103&output=embed&z=16"
+          width="100%" height="100%" style="border:0;filter:invert(90%) hue-rotate(180deg) saturate(0.8) brightness(0.85);" allowfullscreen="" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade" title="Easy Chemistry Location Map">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="ftg">
+      <div class="ftbr">
+        <a href="#hero" class="logo">Easy <span>Chemistry</span></a>
+        <p>Easy Chemistry by S.P. Sir — Bardhaman's trusted name for NEET, JEE, WBCHSE, CBSE, and board exam Chemistry preparation. Open daily at Chhotonilpur Road, Perbirhata, Bardhaman.</p>
+      </div>
+      <div class="ftcol"><h4>Courses</h4><ul>
+        <li><a href="#courses">NEET Chemistry</a></li>
+        <li><a href="#courses">JEE Chemistry</a></li>
+        <li><a href="#courses">Class XI–XII Board</a></li>
+        <li><a href="#courses">Class VIII–X Foundation</a></li>
+        <li><a href="#courses">Mock Tests &amp; Revision</a></li>
+      </ul></div>
+      <div class="ftcol"><h4>Quick Links</h4><ul>
+        <li><a href="#about">About S.P. Sir</a></li>
+        <li><a href="#journey">Institute Journey</a></li>
+        <li><a href="#stories">Success Stories</a></li>
+        <li><a href="#contact">Enroll Now</a></li>
+        <li><a href="https://maps.app.goo.gl/bS3orY7N7rYyeFjb6" target="_blank" rel="noopener">Get Directions</a></li>
+      </ul></div>
+      <div class="ftcol"><h4>Connect</h4><ul>
+        <li><a href="#">YouTube Channel</a></li>
+        <li><a href="#">Telegram Group</a></li>
+        <li><a href="#">Instagram</a></li>
+        <li><a href="#">Facebook Page</a></li>
+        <li><a href="#">WhatsApp Community</a></li>
+      </ul></div>
+    </div>
+    <div class="ftbot">
+      <div>© 2025 Easy Chemistry by S.P. Sir. All Rights Reserved. · Bardhaman, West Bengal – 713103</div>
+      <div class="socials">
+        <a href="#" class="soc soc-yt" title="YouTube">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1C24 15.9 24 12 24 12s0-3.9-.5-5.8zM9.8 15.5V8.5l6.2 3.5-6.2 3.5z"/></svg>
+        </a>
+        <a href="#" class="soc soc-ig" title="Instagram">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0-2.2C8.7 0 8.3 0 7 .1 5.7.1 4.7.3 3.8.6 2.9 1 2.1 1.4 1.4 2.1.7 2.8.2 3.6 0 4.5-.3 5.4-.4 6.4-.1 7.7 0 9 0 9.4 0 12s0 3 .1 4.3c.1 1.3.3 2.3.6 3.2.3.9.7 1.7 1.4 2.4.7.7 1.5 1.1 2.4 1.4.9.3 1.9.5 3.2.5C8.9 24 9.3 24 12 24s3.1 0 4.3-.1c1.3-.1 2.3-.3 3.2-.6.9-.3 1.7-.7 2.4-1.4.7-.7 1.1-1.5 1.4-2.4.3-.9.5-1.9.6-3.2.1-1.3.1-1.7.1-4.3s0-3-.1-4.3c-.1-1.3-.3-2.3-.6-3.2-.3-.9-.7-1.7-1.4-2.4C21.2 1.8 20.4 1.3 19.5 1c-.9-.3-1.9-.5-3.2-.5C15.1 0 14.7 0 12 0zm0 5.8a6.2 6.2 0 1 0 0 12.4A6.2 6.2 0 0 0 12 5.8zm0 10.2a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-10.4a1.44 1.44 0 1 1-2.88 0 1.44 1.44 0 0 1 2.88 0z"/></svg>
+        </a>
+        <a href="#" class="soc soc-tg" title="Telegram">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zm4.24 6.4l-1.68 7.92c-.12.56-.45.7-.91.43l-2.52-1.86-1.22 1.17c-.13.13-.24.24-.5.24l.18-2.56 4.64-4.19c.2-.18-.04-.28-.31-.1l-5.74 3.61-2.47-.77c-.54-.17-.55-.54.11-.8l9.65-3.72c.45-.16.84.11.77.63z"/></svg>
+        </a>
+        <a href="#" class="soc soc-fb" title="Facebook">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M24 12.07C24 5.41 18.63 0 12 0S0 5.41 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.5c-1.5 0-1.96.93-1.96 1.89v2.26h3.32l-.53 3.49h-2.79V24C19.62 23.1 24 18.1 24 12.07z"/></svg>
+        </a>
+        <a href="#" class="soc soc-wa" title="WhatsApp">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51-.17-.01-.37-.01-.57-.01-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.27.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zm-5.47 7.45h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.38A9.86 9.86 0 0 1 2 12.01C2 6.48 6.48 2 12 2s10 4.47 10 10.01-4.48 10-10 10zm8.51-18.52A11.82 11.82 0 0 0 12 0C5.37 0 0 5.37 0 12c0 2.12.55 4.18 1.6 6L0 24l6.18-1.62A11.94 11.94 0 0 0 12 24c6.63 0 12-5.37 12-12 0-3.2-1.25-6.22-3.49-8.69z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="ft-credit">Crafted with ❤️ by <a href="https://www.oryzonx.com" target="_blank" rel="noopener noreferrer">OryzonX</a></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
